@@ -8,6 +8,7 @@ There's a real chess puzzle set up on the board:
 - Black: King on a6
 
 White to move and win. The catch: if you promote the pawn to a queen, it's stalemate (a draw). Only promoting to a **knight** gives checkmate.
+<img width="721" height="734" alt="image" src="https://github.com/user-attachments/assets/c3e50140-9184-44f8-a14c-4dc51b04a19c" />
 
 ## Running it
 
