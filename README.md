@@ -1,4 +1,4 @@
-Underpromotion
+### Underpromotion
 
 A tiny text adventure where the whole world is a chessboard. Every square (a1 to h8) is a room, so there are 64 of them.
 
